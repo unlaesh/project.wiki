@@ -38,5 +38,20 @@ Telegram-бот с расписанием пар для студентов ЮУ�
  
 **Стек.** Python, aiogram, FastAPI, PostgreSQL, Alembic, Playwright, BeautifulSoup.
 
+## Функции системы
 
+- [Feature-Registration](Feature-Registration) — регистрация и выбор группы
+- [Feature-Schedule](Feature-Schedule) — просмотр расписания
+- [Feature-Parser](Feature-Parser) — парсинг расписания с сайта ЮУрГУ
+- [Feature-Notes](Feature-Notes) — заметки к парам
+- [Feature-Notifications](Feature-Notifications) — уведомления о следующей паре
+- [Feature-Admin](Feature-Admin) — панель администратора
+
+## Архитектура
+
+- [Architecture](Architecture) — высокоуровневая архитектура системы (HLD)
+
+## Ссылки
+
+- [Репозиторий](https://github.com/unlaesh/project)
 
