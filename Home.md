@@ -9,7 +9,7 @@
 | **План оставшейся работы** | 12.11.2026 – 15.12.2026 |
 | **Крайний срок готовности** | 15.12.2026 |
 | **Репозиторий** | [unlaesh/project](https://github.com/unlaesh/project) |
-| **Kanban-доска** | [GitHub Project](https://github.com/unlaesh/project/projects) |
+| **Kanban-доска** | [GitHub Project № 1](https://github.com/users/unlaesh/projects/1) |
 
 ## Текущее состояние
 
@@ -47,6 +47,7 @@
 | --- | --- |
 | [Team](Team) | Состав команды, RACI-матрица, должностные инструкции |
 | [Development](Development) | Модель жизненного цикла, процесс разработки, Scrum-роли и события, Definition of Done, правила Kanban-доски и автоматизация |
+| [Estimation](Estimation) | Метод оценки, эталон и предварительная трудоёмкость задач |
 
 Состав из пяти участников на странице [Team](Team) используется как учебная модель команды.
 
