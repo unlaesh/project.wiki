@@ -47,7 +47,7 @@
 | --- | --- |
 | [Team](Team) | Состав команды, RACI-матрица, должностные инструкции |
 | [Development](Development) | Модель жизненного цикла, процесс разработки, Scrum-роли и события, Definition of Done, правила Kanban-доски и автоматизация |
-| [Estimation](Estimation) | Относительные оценки, PERT для MVP и текущие Estimate в GitHub Project |
+| [Estimation](Estimation) | Относительные оценки, PERT, текущие Estimate и резерв трудозатрат |
 
 Состав из пяти участников на странице [Team](Team) используется как учебная модель команды.
 
